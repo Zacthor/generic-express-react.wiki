@@ -4,4 +4,7 @@ To do's:
 1. ~~Add Redux~~
 2. ~~Add Thunk~~
 3. ~~Reorganize files~~
-5. Add some kind of respectable styling to the side.
+4. implement some kind of action example
+5. Create markdown documentation
+6. Implement a react native view
+7. Add some kind of respectable styling to the side.
