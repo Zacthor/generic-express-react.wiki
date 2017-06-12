@@ -8,3 +8,4 @@ To do's:
 5. Create markdown documentation
 6. Implement a react native view
 7. Add some kind of respectable styling to the side.
+8. Pull home and about pages into packages and import them into the pages/index.js
