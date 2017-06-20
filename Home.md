@@ -6,6 +6,7 @@ To do's:
 3. ~~Reorganize files~~
 4. ~~implement some kind of action example~~
 5. ~~Add prop-type to code base and apply it to Home example~~
+6. Introduce SPA functionality.
 7. Create markdown documentation
 8. Implement a react native view
 9. Add some kind of respectable styling to the side.
